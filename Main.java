@@ -5,7 +5,7 @@ class Banner {
 
     Map<Character, String[]> map = new HashMap<>();
 
-    // Constructor to store patterns
+    
     Banner() {
 
         map.put('O', new String[]{
@@ -33,7 +33,7 @@ class Banner {
         });
     }
 
-    // Function to print banner
+    
     void printBanner(String text) {
 
         for (int i = 0; i < 5; i++) {
